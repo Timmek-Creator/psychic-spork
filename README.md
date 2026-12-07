@@ -1,4 +1,4 @@
-# Introduction to GitHub
+Beta-Funktion, erf, psi, polygamma, sinIntegral, cosIntegral, expIntegral, zeta und LambertW(x, Zweig). random()# Introduction to GitHub
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
